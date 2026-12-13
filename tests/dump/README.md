@@ -22,14 +22,14 @@ The native package cache stores installed modules, `deka.lock`, and the optional
 `deka.grants.json` together under `.cache/deka-packages/with-grants-v1/`.
 Older cache entries are bypassed because they omitted installer-issued grants.
 A grant-free install may legitimately have no grants file. The browser host
-forwards `envGranted` to web-ide-kit only when the fixture's `deka.json` lists
+forwards `envGranted` to `@addiscorp/deka-engine` only when the fixture's `deka.json` lists
 a non-empty `security.allow.env` (deka#378 / deka#904); otherwise `process` is
 absent, matching native.
 
 `expected-failures.txt` ratchets all shared-host divergences: full diagnostic
 lists, formatter output, and per-host expectation results. Listed cases remain
 visibly divergent in the dump; unlisted divergences and stale entries fail the
-ratchet. web-ide-kit 0.3.4 also strips plain `export function`, so
+ratchet. `@addiscorp/deka-engine` (since 0.3.4) also strips plain `export function`, so
 `modules-export-async-fn` now agrees and has been removed from the ratchet.
 The remaining deka#904 row is `modules-import-non-relative-001` (documented
 per-host string difference; see `docs/dekascript/missing-module-diagnostics.mdx`).
