@@ -16,7 +16,7 @@ import {
   runCompiledJsInBrowser,
   runProjectInBrowser,
 } from './run-browser'
-import { setCompilerArtifactPath } from '@dekaruntime/web-ide-kit/runtime'
+import { setCompilerArtifactPath } from '@addiscorp/deka-engine/runtime'
 import { fixtureEnvGranted, isWasmProjectSource, loadAllTests, type HatsCategory, type HatsHost, type HatsTest, type HatsTestStage, type HatsTestStatus } from './tests'
 import { computeOverallStatus, type HatsOverallStatus } from './overall-status'
 

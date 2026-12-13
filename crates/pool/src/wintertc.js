@@ -41,7 +41,7 @@ const __wintertc_print = Deno.core.print.bind(Deno.core);
   // and the browser host format identically. No formatter existed anywhere
   // in the runtime before this (echo() only ever accepted `string`), so
   // this is the one implementation both hosts are meant to share; the
-  // browser host (`@dekaruntime/web-ide-kit`, a separate repo) still needs
+  // browser host (`@addiscorp/deka-engine`, a separate repo) still needs
   // its own copy ported from this algorithm — see the PR body.
   // deka#1116: console must never throw and never hang a request. A
   // host-bridge object with a throwing getter, a revoked/trapping Proxy, or

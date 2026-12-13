@@ -2,7 +2,7 @@ import {
   runDekaJs,
   setCompilerArtifactPath,
   terminateSharedSandbox,
-} from '@dekaruntime/web-ide-kit/runtime'
+} from '@addiscorp/deka-engine/runtime'
 
 setCompilerArtifactPath('https://dsc-wasm.deka.gg/latest/deka-compiler-artifact.json')
 

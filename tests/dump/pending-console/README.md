@@ -35,9 +35,9 @@ Once dsc ships `console`:
 2. Rename to `.pass.ds`, move the eight directories into
    `dekaruntime/testsuite`'s `corpus/` (a new `console` category, or spread
    across existing categories — testsuite's call), and drop this README.
-3. Add the browser-host expectation once `@dekaruntime/web-ide-kit` ports
+3. Add the browser-host expectation once `@addiscorp/deka-engine` ports
    the same formatter (tracked separately — see this PR's body for the
-   web-ide-kit issue).
+   deka-engine issue).
 
 ## Formatter contract these fixtures pin
 
